@@ -1,8 +1,9 @@
 Welcome to the QuickImagePick wiki!
 
-This is an Android library used to easily handle image picking process.
+This is an Android library used to easily handle image picking flow.
 
-Quick links:
+Start with [[Documentation]]
 
-* [Documentation](https://github.com/aviadmini/quickimagepick/wiki/Documentation)
-* [Changelog](https://github.com/aviadmini/quickimagepick/wiki/Changelog)
+Proceed to [[Advanced usage]] for customization ;)
+
+Check the [[Changelog]] for new features and fixes
