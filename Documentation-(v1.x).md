@@ -1,3 +1,5 @@
+v1.x API is @Deprecated but functional
+
 ## Basic usage
 
 ### Step 1: import Gradle dependency
@@ -8,9 +10,10 @@ repositories {
 }
     
 dependencies {
-    compile 'com.github.aviadmini:quickimagepick:1.3.0'
+    compile 'com.github.aviadmini:quickimagepick:2.0.0'
 }
 ```
+v2.0.0 contains fixes to old API as well, thus is best one to use
 
 ### Step 2: trigger pick flow 
 
