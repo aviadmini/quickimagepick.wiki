@@ -1,0 +1,5 @@
+* [[Home]]
+* [[Documentation]]
+* [[Advanced usage]]
+* [[Changelog]]
+* [[Documentation (v1.x)]]
