@@ -85,7 +85,7 @@ super.onActivityResult(pRequestCode, pResultCode, pData);
 ### Save content from `Uri` to a `File`
 
 ```java
-QuickImagePick.saveContentToFile(Context, Uri, File) throws IOException;
+UriUtils.saveContentToFile(Context, Uri, File) throws IOException;
 ```
 
 ### Allow only local content to be picked
@@ -106,12 +106,12 @@ QuickImagePick.setAllImageTypesAllowed(Context);
 ### Get MIME type or common file extension of an `Uri`
 
 ```java
-QuickImagePick.getUriMimeType(Context, Uri);
-QuickImagePick.getUriFileExtension(Context, Uri);
+UriUtils.getUriMimeType(Context, Uri);
+UriUtils.getUriFileExtension(Context, Uri);
 ```
 
 ### Delete content specified by `Uri`
 
 ```java
-QuickImagePick.deleteContent(Context, Uri);
+UriUtils.deleteContent(Context, Uri);
 ```
