@@ -20,6 +20,7 @@ Also `PickRequest` returns an `int` value of trigger result. This value defines 
 
 This class has a bunch of useful static methods for working with `Uri` objects. They are _mainly_ designed to work with image Uris returned by the library but should work with others as well.
 
+* `contentExists(Context, Uri)` returns true if content specified by Uri exists
 * `deleteContent(Context, Uri)` deletes content defined by `Uri`. Use with caution
 * `saveContentToFile(Context, Uri, File)` saves content defined by `Uri` to the `File` supplied
 * `getMimeType(Context, Uri)` returns a String MIME type of Uri content if it can be determined
